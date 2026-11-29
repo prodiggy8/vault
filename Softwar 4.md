@@ -5,7 +5,7 @@ author:
 description:
 aliases:
 date created: Tuesday, November 24th 2026, 3:34:56 pm
-date modified: Tuesday, November 24th 2026, 3:35:15 pm
+date modified: Tuesday, November 24th 2026, 4:35:01 pm
 ---
 
 ## Chapter 10
@@ -33,9 +33,8 @@ More than 4,000 developers worked on it, and Ellison called it the largest softw
 
 - Oracle also breaks a basic rule by shipping before running the software itself, so customers become the guinea pigs. The beta testing is also flawed, because it ran on Oracle's own machines and hid the upgrade problems.
 
-
-
 After launch, complaints pile up. The rumor of "five thousand patches" sticks to Oracle for most of a year. When Oracle finally moves itself onto 11i over New Year's, its order system is down for two weeks. A fixed release (11.5.3) arrives in February 2001, but the bad press continues. A feud with the Oracle Applications Users Group (who had the right to stage conferences), which gives the press a steady supply of negative quotes, adds to it.
+
 - Talk to users, no logos vs advertise
 - OAUG continued to run conferences without support, Oracle ran their own
 - “Arrogant” company
@@ -102,9 +101,7 @@ His advice is then to cut the budget. Stop some integration projects, redirect p
 
 Replacing 97 local email systems with one global system, and 2,000 Windows file servers with one global file-sharing system, were quick wins. He claims they cut costs 50 to 75% in about ninety days, saved more than the $250 million, and helped halve the IT budget.
 
-
 Kovacevich asks whether adopting the software's practices erodes what makes a company unique. Oracle's Steve Perkins answers that Oracle's apps are flexible, unlike SAP's. -> **flexibility**
-
 
 ## Chapter 12
 
