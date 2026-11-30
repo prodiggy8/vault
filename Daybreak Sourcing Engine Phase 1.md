@@ -54,10 +54,12 @@ Grabbed papers from OpenAlex from before 2022, ran the pipeline, ranked based on
 - [ ] We must extract more schools I will probably need an LLM API key to do that.
 	- Top 20 CS
 	- Top 20 USA
-	- 
+	- CS Rankings AI pages
 - [ ] **Monthly** job to re-download pages, re-extract people to get:
 	- Who left
 	- New people
+
 - [ ] X following graph is the next lowest hanging fruit. I found a SaaS that we can copy. I will start a free trial and try to reverse engineer.
+
 - [ ] Linkedin: I will need an Apify key, will send details later.
-	- There’s also a SaaS called Harmonic that gives us digested data from LinkedIn.
+	- Ask Harmonic for API pricing
