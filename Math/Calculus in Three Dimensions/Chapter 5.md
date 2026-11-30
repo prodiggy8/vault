@@ -52,10 +52,6 @@ $$\iint_{D}f(x,y)dA=\int_{c}^d \left[ \int_{h_{1}(y)}^{h_{2}(y)}f(x,y)dx\right]d
 > [!important]
 > Integrate with respect to the lines first, dependent variable becomes the inner integral.
 
-#### Order of Integration
-
- 
-
 # 5.3 Polar Integrals
 
 We work with **polar rectangles** with sides of size $r$ and $\theta$ and integrate over them.
@@ -106,19 +102,3 @@ $\rho, \theta, \phi$
 $\rho = \text{distance from origin} = \sqrt{ x^2 + y^2 + z ^2 }$
 $\theta = \text{polar angle}$
 $\phi = \text{angle from the positive z-axis}$
-
-# 5.6 Center of Mass and Moments of Inertia
-
-Center of mass is a balancing point.
-
-Equal to $\frac{M}{m}$ where $M=\sum_{i=1}^n m_{i} x_{i}$. Same for other dimensions. $m$ is sum of mass.
-
-**Lamina:** let $\rho$ be the density. Then:
-Mass is:
-$$\rho \int_{a}^b f(x)dx$$
-$$M_{x} = \rho \int_{a}^b \frac{f(x)^2}{2}dx$$
-$$M_{y} = \rho \int_{a}^b xf(x)dx$$
-You can define a function $h(x) = f(x) - g(x)$ if the lamina is bounded by two functions.
-
-**Symmetry:** if lamina symmetric about axis, the center of mass must lie on that axis.
-
