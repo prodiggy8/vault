@@ -8,22 +8,23 @@ date created: Saturday, April 11th 2026, 5:16:03 pm
 date modified: Tuesday, October 27th 2026, 1:38:23 pm
 ---
 # Tomorrow (Nov. 30)
-- [ ] 10-11:30pm - Unit 6.2 Calculus
-- [ ] 2-3:30pm - Approximation algorithms with a stop for Sanii
+- [x] 10-11:30pm - Unit 6.2 Calculus
 - [ ] 3:30-6pm - Daybreak
 - [ ] 6:30 - 11pm:
 	- [ ] Unit 6.3 Calculus
 	- [ ] Read distributed code, review Chandy Lamport lecture
 	- [ ] Leave Computational Perception working
+	- [ ] Leave algorithms working
 
 **Let Daybreak know I’ll be mostly off for the week!**
 # Dec 1
 - [ ] Read Distributed code
-- [ ] Online algorithms, Multiplicative Weights
+- [ ] Distributed homework
+- [ ] Online algorithms, Approximation algorithms
 - [ ] Unit 6.4
 
 # Dec 2
-- [ ] Fast Fourier Transform (Algorithms)
+- [ ] Fast Fourier Transform (Algorithms), Multiplicative Weights
 - [ ] 6.5 Calculus
 - [ ] Distributed - Paxos, Security lectures
 

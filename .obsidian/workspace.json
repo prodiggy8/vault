@@ -68,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -235,7 +235,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "e04d9a0fe91d332d",
+  "active": "d3c76166e737618e",
   "lastOpenFiles": [
     "6.2 Line Integrals.md",
     "Home.md",
