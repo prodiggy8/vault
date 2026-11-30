@@ -27,7 +27,7 @@ $$
 m \cdot A(R) \leq \iint_{R}f(x,y)dA \leq M \cdot A(R)
 $$
 
-**Area of $R$** given by $A(R)=\iint_{1}dA$
+**Area of $R$** given by $A(R)=\iint 1dA$
 
 Property: if we can separate $f(x,y)=g(x)h(y)$ then:
 $$\iint f(x,y)dA=\left( \int_{a}^b g(x)dx \right)\left( \int_{c}^d h(y)dy \right)$$
