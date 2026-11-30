@@ -52,15 +52,9 @@ $$\iint_{D}f(x,y)dA=\int_{c}^d \left[ \int_{h_{1}(y)}^{h_{2}(y)}f(x,y)dx\right]d
 > [!important]
 > Integrate with respect to the lines first, dependent variable becomes the inner integral.
 
-#### Decomposing
+#### Order of Integration
 
-Sometimes it’s useful to divide $D$ into a type I and a type II non-overlapping regions.
-
-
-> [!Warning]
-> Hard topic, do exercises
-> SPECIALLY regarding changing the order of integration
-
+ 
 
 # 5.3 Polar Integrals
 
