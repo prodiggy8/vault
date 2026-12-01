@@ -36,9 +36,24 @@
               "icon": "lucide-file",
               "title": "6.2 Line Integrals"
             }
+          },
+          {
+            "id": "647cecdb49340153",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Home"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -205,8 +220,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d1276c064f0815e4",
+  "active": "647cecdb49340153",
   "lastOpenFiles": [
+    "6.2 Line Integrals.md",
+    "Lecture 16 Double Integrals.md",
     "Math/Calculus in Three Dimensions/Chapter 5.md",
     "Home.md",
     "Daybreak Sourcing Engine Phase 1.md",
@@ -216,10 +233,8 @@
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.b4e85d4d1c9b",
     "sedJPPepA",
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.c08b06f5b920",
-    "6.2 Line Integrals.md",
     "Untitled 9.md",
     "6.1 Vector Fields.md",
-    "Lecture 16 Double Integrals.md",
     "Learn.md",
     "Softwar 3.md",
     "Softwar 4.md",

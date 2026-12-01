@@ -20,24 +20,25 @@ date modified: Monday, November 30th 2026, 10:36:57 pm
 - [ ] Read Distributed code
 - [ ] Distributed homework
 - [ ] Online algorithms, Approximation algorithms
-- [ ] Unit 6.4
+- [ ] Unit 6.3
 
 # Dec 2
 - [ ] Fast Fourier Transform (Algorithms), Multiplicative Weights
-- [ ] 6.5 Calculus
+- [ ] 6.4 Calculus
 - [ ] Distributed - Paxos, Security lectures
 
 # Dec 3
-- [ ] 6.6, 6.7 Calculus
+- [ ] 6.5, 6.6 Calculus
 - [ ] Algorithms: hashes and recitation on hashes
 - [ ] Distributed - Fault Tolerance, RAID
 
 # Dec 4
 - [ ] Distributed - BTF until MapReduce
-- [ ] Calculus - 6.8
+- [ ] Calculus - 6.7
 - [ ] Algorithms - General Matchings
 
 # Dec 5
+- [ ] Calculus - 6.8
 - [ ] Calculus - Center of mass, probability and exercises
 - [ ] Distributed - Spark until Kafka
 - [ ] Algorithms - Games
