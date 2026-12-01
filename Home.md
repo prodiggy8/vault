@@ -5,18 +5,17 @@ author:
 description:
 aliases:
 date created: Saturday, April 11th 2026, 5:16:03 pm
-date modified: Tuesday, October 27th 2026, 1:38:23 pm
+date modified: Monday, November 30th 2026, 10:36:57 pm
 ---
+
 # Tomorrow (Nov. 30)
 - [ ] 10-11:30pm - Unit 6.2 Calculus
 - [x] 3:30-6pm - Daybreak
 - [x] 6:30 - 11pm:
 	- [ ] Unit 6.3 Calculus
 	- [ ] Read distributed code, review Chandy Lamport lecture
-	- [ ] Leave Computational Perception working
-	- [ ] Leave algorithms working
-
-**Let Daybreak know I’ll be mostly off for the week!**
+	- [x] Leave Computational Perception working
+	- [x] Leave algorithms working
 # Dec 1
 - [ ] Read Distributed code
 - [ ] Distributed homework
