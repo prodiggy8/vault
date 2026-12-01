@@ -33,7 +33,7 @@ Arrange into $m$ stacks such that we minimize the height of the shortest.
 
 **Problem 1** Give a concise argument that makespan of 8 is optimal for the block stacking example above.
 
-	Since we have 3 stacks and the sum of all blocks is 22, we must have height at least 22 / 3 = 7.33. Since we only have integer heights, the minimum height must be ceil(7.33) = 8.
+> Since we have 3 stacks and the sum of all blocks is 22, we must have height at least 22 / 3 = 7.33. Since we only have integer heights, the minimum height must be $\lceil 7.33 \rceil = 8$.
 
 ### Algorithms
 
