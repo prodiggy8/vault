@@ -87,7 +87,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "type:#note",
+                "query": "chandy",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,7 +126,8 @@
               "title": "Tags"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -222,10 +223,12 @@
   },
   "active": "647cecdb49340153",
   "lastOpenFiles": [
+    "Distributed Systems.md",
+    "Computer Science/Distributed Systems/Logging and Checkpoints.md",
+    "Home.md",
     "6.2 Line Integrals.md",
     "Lecture 16 Double Integrals.md",
     "Math/Calculus in Three Dimensions/Chapter 5.md",
-    "Home.md",
     "Daybreak Sourcing Engine Phase 1.md",
     "Daybreak Sourcing Engine.md",
     "Untitled 10.md",
@@ -254,8 +257,6 @@
     "Assessments and Integrations Roadmap 2.md",
     "Assessments and Integrations Roadmap.md",
     "Untitled 5.md",
-    "Untitled 6.md",
-    "Daybreak.md",
     "_assets/Pasted image 20261119145212.png",
     "_assets/Daybreak Sourcing Engine-1.png",
     "_assets/Daybreak Sourcing Engine.png",
