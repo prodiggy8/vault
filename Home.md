@@ -9,26 +9,25 @@ date modified: Monday, November 30th 2026, 10:36:57 pm
 ---
 
 # Tomorrow (Nov. 30)
-- [ ] 10-11:30pm - Unit 6.2 Calculus
+- [x] 10-11:30pm - Unit 6.2 Calculus
 - [x] 3:30-6pm - Daybreak
 - [x] 6:30 - 11pm:
-	- [ ] Unit 6.3 Calculus
-	- [ ] Read distributed code, review Chandy Lamport lecture
+	- [x] Read distributed code, review Chandy Lamport lecture
 	- [x] Leave Computational Perception working
 	- [x] Leave algorithms working
 # Dec 1
 - [ ] Read Distributed code
-- [ ] Distributed homework
+- [ ] Distributed homework -> lectures?
 - [ ] Online algorithms, Approximation algorithms
 - [ ] Unit 6.3
 
 # Dec 2
 - [ ] Fast Fourier Transform (Algorithms), Multiplicative Weights
-- [ ] 6.4 Calculus
+- [ ] 6.4, 6.5 Calculus
 - [ ] Distributed - Paxos, Security lectures
 
 # Dec 3
-- [ ] 6.5, 6.6 Calculus
+- [ ] 6.6 Calculus
 - [ ] Algorithms: hashes and recitation on hashes
 - [ ] Distributed - Fault Tolerance, RAID
 
