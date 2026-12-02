@@ -16,35 +16,35 @@ date modified: Monday, November 30th 2026, 10:36:57 pm
 	- [x] Leave Computational Perception working
 	- [x] Leave algorithms working
 # Dec 1
-- [ ] Read Distributed code
-- [ ] Distributed homework -> lectures?
-- [ ] Online algorithms, Approximation algorithms
-- [ ] Unit 6.3
+- [x] Read Distributed code
 
 # Dec 2
+- [ ] Distributed homework -> lectures?
+- [ ] Online algorithms, Approximation algorithms
 - [ ] Fast Fourier Transform (Algorithms), Multiplicative Weights
-- [ ] 6.4, 6.5 Calculus
-- [ ] Distributed - Paxos, Security lectures
+- [ ] Algorithms Homework
+- [ ] Sanii rebuild Metabase (needs to be done)
 
 # Dec 3
-- [ ] 6.6 Calculus
+- [ ] 6.3
 - [ ] Algorithms: hashes and recitation on hashes
-- [ ] Distributed - Fault Tolerance, RAID
+- [ ] Distributed - Paxos, Security
+- [ ] Distributed - Fault Tolerance, RAID -> with homeworks
+- [ ] Calculus 3D print -> both model and printing!
 
 # Dec 4
 - [ ] Distributed - BTF until MapReduce
-- [ ] Calculus - 6.7
+- [ ] Calculus 6.4, 6.5
 - [ ] Algorithms - General Matchings
 
 # Dec 5
-- [ ] Calculus - 6.8
+- [ ] Calculus - 6.6, 6.7
 - [ ] Calculus - Center of mass, probability and exercises
 - [ ] Distributed - Spark until Kafka
 - [ ] Algorithms - Games
 
 # Dec 6
-- [ ] Review Reasoning with Data
-- [ ] Calculus - First quarter of the course
+- [ ] Calculus - First quarter of the course, 6.8
 - [ ] Algorithms
 
 # Dec 7
