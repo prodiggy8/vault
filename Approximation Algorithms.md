@@ -17,13 +17,13 @@ date modified: Friday, November 13th 2026, 11:37:03 am
 > **Minimization:** $c$-approximation ($c>1$) if for **all inputs**, $\text{ALG} \leq c \cdot \text{OPT}$
 > **Maximization:** $c$-approximation ($0 < c < 1$) if for **all inputs** $\text{ALG} \geq c \cdot \text{OPT}$
 
-# Problem 1
+# Scheduling Problem
 
 $m$ identical machines, want to schedule $n$ jobs. Each job has processing time $p_{i} > 0$. 
 Minimize load of most loaded machine.
 
 If $S_{j}$ is the set of jobs assigned to machine $j$, we minimize:
-$$max_{1 \leq j \leq m} \sum_{i \in S_{i}}p_{i}$$
+$$\max_{1 \leq j \leq m} \sum_{i \in S_{i}}p_{i}$$
 **Alternative definition**
 
 $n$ blocks, block $i$ has height $p_{i}$.
@@ -35,17 +35,45 @@ Arrange into $m$ stacks such that we minimize the height of the shortest.
 
 > Since we have 3 stacks and the sum of all blocks is 22, we must have height at least 22 / 3 = 7.33. Since we only have integer heights, the minimum height must be $\lceil 7.33 \rceil = 8$.
 
-### Algorithms
-
-**Greedy**
+### Bad greedy algorithm
 
 Start with $m$ empty stacks, then for each block, place it in the shortest one so far.
 
 > [!Theorem]
-> The greedy approach outputs a solution with makespan at most 2 times the optimum.
+> This algorithm is a 2-approximation
 
-Call last block added to tallest stack $i*$ with height $p_{i*}$ and remaining height of tallest stack $L$.
-$\text{ALG} = L + p_{i*}$
+- Let height of last block $i*$ added to tallest stack be $p_{i*}$
+- Let remaining height of tallest stack $L$
+- $\text{ALG}=L + p_{i*}$
 
-We know $\forall i \; \text{OPT} \geq p_{i}$ including $i*$ since every block must be placed somewhere.
-Since the algorithm chooses the *shortest stack*, $L$ was shortest!
+- Every block must be placed somewhere, so $\forall i \; \text{OPT} \geq p_{i}$ and $\text{OPT} \geq p_{i*}$
+- Algorithm chooses the *shortest* stack so $L$ must be the shortest until before $p_{i*}$
+- Hence $\text{OPT} \geq L$
+
+- $\text{ALG}=L + p_{i*}\leq OPT + OPT = 2OPT$
+
+### Better greedy algorithm
+
+Sort the blocks from biggest to smallest, then perform the greedy algorithm.
+
+> [!Theorem]
+> This algorithm is a 1.5-approximation
+
+- Last block $i*$ added to tallest stack has height $p_{i*}$
+- Remaining height is $L$
+- $\text{OPT} \geq L$ and $\text{OPT} \geq p_{i*}$
+
+Case $L>0$:
+- $L$ was shortest stack, so all others have blocks too
+- Blocks were processed in sorted order
+- If we have $m$ stacks, we have at least $m+1$ blocks of size $\geq p_{i*}$
+- By pigeonhole principle, since there are $m$ stacks, at least one block will contain 2 blocks of size at least $p_{i*}$
+- Hence $\text{OPT} \geq 2p_{i*}$ or $p_{i*} \leq \frac{1}{2}OPT$
+- $\text{ALG} = L + p_{i*} \leq \text{OPT} + \frac{1}{2} \text{OPT}=1.5 \text{OPT}$
+
+Case $L=0$:
+- $\text{ALG}=p_{i*}$
+- Since $\text{OPT} \geq p_{i*}$, $\text{ALG}=\text{OPT}$
+
+# Vertex Cover
+
