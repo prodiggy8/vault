@@ -50,9 +50,7 @@ Other components have the same amount of edges from $M$ and $M*$. As for edges t
 Summing, we have $|M| \geq \frac{2}{3}|M*|$.
 
 b)
-A greedy maximal matching is a matching obtained by starting with empty, repeatedly looking for edges both of whose ends are free (unmatched) and adding to the matching. Terminates when no more edges to add.
-
-Proposed approximation algo A:
+Proposed approximation algorithm:
 1. Construct greedy maximal matching $M_0$ and set $M=M_0$
 2. Process each edge $(u,v) \in M_{0}$ once
 3. If there are distinct currently free vertices $x$ and $y$ with $(x,u), (y,v)\in E$, replace $(u,v)$ in $M$ by them.
@@ -60,8 +58,27 @@ Proposed approximation algo A:
 
 Only edges of the original matching $M_0$ are processed, newly added matching edges are never processed.
 
-Prove the resuting matching has no augmneting path of length 1 or 3. In particular, explain why later changes cannot create a length 3 augmenting path whose middle edge has already been processed or never added.
+Prove the resulting matching has no augmenting path of length $1$ or $3$. In particular, explain why later changes cannot create a length $3$ augmenting path whose middle edge has already been processed or never added.
 
 Every replacement $(u,v) \rightarrow (x,u),(y,v)$ matches two previously free vertices and leaves $u,v$ matched. Therefore the set of free vertices only shrinks.
 
-Since $M_{0}$ is maximal, no two initially free vertices are adjacent.
+Since $M_{0}$ is maximal, no two initially free vertices are adjacent, ruling out length-$1$ augmenting paths.
+
+A length-$3$ augmenting path must have a matching edge in the middle. It can be of two types:
+
+- An original edge $(u,v)$ that remains in $M$
+
+When it was processed, no distinct free neighbors $x$ and $y$ existed, otherwise it would have been replaced. Since the free set only shrinks, such a pair cannot appear later.
+
+- A newly added edge $(x,u)$
+
+Vertex $x$ was initially free. Maximality of $M_{0}$ implies that $x$ has no initially free neighbor, and hence no finally free neighbor. A length-$3$ augmenting path with middle edge $(x,u)$ would require a free neighbor of $x$, which is impossible. The same argument applies to $(v,y)$.
+
+Hence the final matching has no augmenting path of length $1$ or $3$. By part (a), the algorithm is a $\frac{2}{3}$-approximation.
+
+c)
+Maintain an array storing each vertex’s partner or indicating that it’s free. Construct $M_0$ by scanning the edges and matching endpoints whenever both are free. Save the original matching edges in a list.
+
+For each $(u,v) \in M_{0}$, scan each endpoint’s adjacency list and retain up to two distinct currently free neighbors. Check the at most four pairs of retained neighbors for $x \neq y$. If such a pair exists, perform the replacement and update the partner array in constant time.
+
+Two neighbors per endpoint suffice: if both retained lists are nonempty and either contains two
