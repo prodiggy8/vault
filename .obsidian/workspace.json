@@ -113,7 +113,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -280,10 +280,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d9ad8a1a34524f6e",
+  "active": "85fabce32153151b",
   "lastOpenFiles": [
-    "Home.md",
     "General Matchings.md",
+    "Home.md",
     "Homework 8 Algo.md",
     "Convolutions.md",
     "Online Algorithms.md",
