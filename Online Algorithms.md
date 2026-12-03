@@ -67,3 +67,6 @@ Define potential that depends on state of the move-to-front algorithm and the st
 $$\Phi_{t}=2 \cdot (\text{number of inversions between B's list and MTF's list at time t})$$
 An **inversion** is a pair of distinct $(x,y)$ that appears in one order in $B$ and another in MTF. It’s a measure of similarity.
 
+For any particular step let $C_{MTF}$ and $C_{B}$ be the actual costs on the step. $AC_{MTF}=C_{MTF}+\Delta \Phi$ is the amortized cost. We want to show:
+$$AC_{MTF} \leq 4 \cdot C_{B}$$
+
