@@ -26,3 +26,6 @@ An **augmenting path** in $G$ and $R$ is a path which alternates between unmatch
 > Consider $G$ and matching $M$. There exists an augmenting path for $M$ in $G$ if and only if $M$ is not a maximum matching in $G$.
 
 - Given an augmenting path, we can find a bigger matching by toggling all edges on the augmenting path in and out of the matching.
+
+# Blossoms
+
