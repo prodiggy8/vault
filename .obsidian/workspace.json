@@ -88,13 +88,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homework 8 Algo.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Homework 8 Algo"
+              "title": "Home"
             }
           },
           {
@@ -103,17 +103,17 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "General Matchings.md",
+                "file": "Homework 8 Algo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "General Matchings"
+              "title": "Homework 8 Algo"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -280,12 +280,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "85fabce32153151b",
+  "active": "d9ad8a1a34524f6e",
   "lastOpenFiles": [
     "General Matchings.md",
+    "Untitled 11.md",
+    "Convolutions.md",
     "Home.md",
     "Homework 8 Algo.md",
-    "Convolutions.md",
     "Online Algorithms.md",
     "Approximation Algorithms.md",
     "Computer Science/Distributed Systems/Networking.md",
@@ -312,7 +313,6 @@
     "Replication.md",
     "Raft.md",
     "_assets/Replication.png",
-    "Concepts/Minimum Spanning Trees.md",
     "_assets/Calculus Homework 11-1.png",
     "_assets/Pasted image 20261119202506.png",
     "_assets/Calculus Homework 11.png",

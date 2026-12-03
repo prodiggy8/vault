@@ -13,6 +13,7 @@ Given $A$ and $B$, and a bipartite graph $G$ with $n$ vertices in each part. The
 a)
 
 Sort $A$ and $B$ in decreasing order. Output $H(k)=\sum_{i=1}^k a_{i}b_{i}$ for every $k$, using prefix sum.
+$$H(k+1)=H(k)+a_{k+1}b_{k+1}$$
 
 **Correctness**
 
@@ -43,23 +44,13 @@ By definition: $c_{k}=\sum_{0\leq i\leq k}a_{i} * b_{k-i}$
 Devise $\frac{2}{3}$-approximation algorithm for maximum matchings.
 
 a)
-Consider the components of $M\Delta M*$. If a component is an augmenting path then it must have $k$ edges from $M$ and $k+1$ from $M*$. Since no paths of length 1 and 3, $r\geq 2$.
+Consider the components of $M\Delta M*$. If a component is an augmenting path then it must have $r$ edges from $M$ and $r+1$ from $M*$. Since no augmenting paths of length 1 and 3, $r\geq 2$.
 $$\frac{r}{r+1}\geq \frac{2}{3}$$
 Other components have the same amount of edges from $M$ and $M*$. As for edges that are shared between both, they obviously contribute the same to both counts.
 
 Summing, we have $|M| \geq \frac{2}{3}|M*|$.
 
 b)
-Proposed approximation algorithm:
-1. Construct greedy maximal matching $M_0$ and set $M=M_0$
-2. Process each edge $(u,v) \in M_{0}$ once
-3. If there are distinct currently free vertices $x$ and $y$ with $(x,u), (y,v)\in E$, replace $(u,v)$ in $M$ by them.
-4. Return $M$
-
-Only edges of the original matching $M_0$ are processed, newly added matching edges are never processed.
-
-Prove the resulting matching has no augmenting path of length $1$ or $3$. In particular, explain why later changes cannot create a length $3$ augmenting path whose middle edge has already been processed or never added.
-
 Every replacement $(u,v) \rightarrow (x,u),(y,v)$ matches two previously free vertices and leaves $u,v$ matched. Therefore the set of free vertices only shrinks.
 
 Since $M_{0}$ is maximal, no two initially free vertices are adjacent, ruling out length-$1$ augmenting paths.
@@ -77,8 +68,13 @@ Vertex $x$ was initially free. Maximality of $M_{0}$ implies that $x$ has no ini
 Hence the final matching has no augmenting path of length $1$ or $3$. By part (a), the algorithm is a $\frac{2}{3}$-approximation.
 
 c)
-Maintain an array storing each vertex’s partner or indicating that it’s free. Construct $M_0$ by scanning the edges and matching endpoints whenever both are free. Save the original matching edges in a list.
+Keep an array that either indicates a vertex’s partner or that it’s free.
 
-For each $(u,v) \in M_{0}$, scan each endpoint’s adjacency list and retain up to two distinct currently free neighbors. Check the at most four pairs of retained neighbors for $x \neq y$. If such a pair exists, perform the replacement and update the partner array in constant time.
+Build $M_{0}$. Go through each vertex and then each neighbor, pick the first free until none are available in $O(m+n)$.
 
-Two neighbors per endpoint suffice: if both retained lists are nonempty and either contains two
+For each $(u,v) \in M_{0}$, scan each endpoint’s adjacency list and keep up to two distinct free neighbors.
+- If either $u,v$ have no neighbors then no pair exists
+- If they both have one, check it’s not the same and if it is, skip.
+- Otherwise a distinct pair exists: take $x \neq y$ and substitute in the partner array.
+
+**Complexity:** Processing $(u,v)$ costs $O(1 + \deg u + \deg v)$. $M_{0}$ is a matching, so neither $u$ or $v$ belong to any other edge of $M_{0}$.
