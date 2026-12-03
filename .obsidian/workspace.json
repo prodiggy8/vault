@@ -83,13 +83,18 @@
             }
           },
           {
-            "id": "5eb6a90c4d40499c",
+            "id": "85fabce32153151b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Homework 8 Algo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Homework 8 Algo"
             }
           }
         ],
@@ -260,9 +265,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "5eb6a90c4d40499c",
+  "active": "85fabce32153151b",
   "lastOpenFiles": [
     "Convolutions.md",
+    "Homework 8 Algo.md",
     "Home.md",
     "Online Algorithms.md",
     "Approximation Algorithms.md",
@@ -292,7 +298,6 @@
     "_assets/Replication.png",
     "Concepts/Minimum Spanning Trees.md",
     "Concepts/Mental Ability.md",
-    "Concepts/Learning.md",
     "_assets/Calculus Homework 11-1.png",
     "_assets/Pasted image 20261119202506.png",
     "_assets/Calculus Homework 11.png",
