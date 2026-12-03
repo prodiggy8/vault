@@ -19,15 +19,15 @@ date modified: Monday, November 30th 2026, 10:36:57 pm
 - [x] Read Distributed code
 
 # Dec 2
-- [ ] Distributed homework -> lectures?
-- [ ] Online algorithms, Approximation algorithms
-- [ ] Fast Fourier Transform (Algorithms), Multiplicative Weights
-- [ ] Algorithms Homework
+- [x] Distributed homework
+- [ ] Online algorithms (most) Approximation algorithms (most)
+- [ ] General matchings (beginning), convolution (beginning)
+- [x] Algorithms Homework
 - [ ] Sanii rebuild Metabase (needs to be done)
 
 # Dec 3
 - [ ] 6.3
-- [ ] Algorithms: hashes and recitation on hashes
+- [ ] Algorithms: finish lectures
 - [ ] Distributed - Paxos, Security
 - [ ] Distributed - Fault Tolerance, RAID -> with homeworks
 - [ ] Calculus 3D print -> both model and printing!
