@@ -103,17 +103,32 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homework 8 Algo.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Homework 8 Algo"
+              "title": "Home"
+            }
+          },
+          {
+            "id": "432f4c66e2ce543d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Doubly Ruled Surfaces Calculus.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Doubly Ruled Surfaces Calculus"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -280,9 +295,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d9ad8a1a34524f6e",
+  "active": "432f4c66e2ce543d",
   "lastOpenFiles": [
     "Home.md",
+    "_assets/WhatsApp Image 2026-12-04 at 09.27.46.jpeg",
+    "_assets/WhatsApp Image 2026-12-04 at 09.27.46 (1).jpeg",
+    "Doubly Ruled Surfaces Calculus.md",
     "Convolutions.md",
     "Homework 8 Algo.md",
     "General Matchings.md",
@@ -310,8 +328,6 @@
     "Learn.md",
     "Softwar 3.md",
     "Softwar 4.md",
-    "Replication.md",
-    "Raft.md",
     "_assets/Replication.png",
     "_assets/Calculus Homework 11-1.png",
     "_assets/Pasted image 20261119202506.png",
@@ -320,8 +336,6 @@
     "_assets/Daybreak Sourcing Engine-1.png",
     "_assets/Daybreak Sourcing Engine.png",
     "_assets/Approximation Algorithms.png",
-    "_assets/Distributed Systems-2.png",
-    "_assets/Distributed Systems-1.png",
     "Work/Latent Intelligence/Softwar Round Table (Ch 1-3).md.tmp.324457.e59fa93f4279",
     "Computer Science/Computational Perception",
     "Computer Science/Algorithms/451/Homeworks",
