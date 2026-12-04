@@ -77,4 +77,4 @@ For each $(u,v) \in M_{0}$, scan each endpoint’s adjacency list and keep up to
 - If they both have one, check it’s not the same and if it is, skip.
 - Otherwise a distinct pair exists: take $x \neq y$ and substitute in the partner array.
 
-**Complexity:** Processing $(u,v)$ costs $O(1 + \deg u + \deg v)$. $M_{0}$ is a matching, so neither $u$ or $v$ belong to any other edge of $M_{0}$.
+**Complexity:** Processing $(u,v)$ costs $O(1 + \deg u + \deg v)$. $M_{0}$ is a matching, so neither $u$ or $v$ belong to any other edge of $M_{0}$.q
