@@ -11,10 +11,15 @@
             "id": "cd5a0c4a8e60c8d8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Homework 12.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Homework 12"
             }
           }
         ]
@@ -186,6 +191,7 @@
   },
   "active": "cd5a0c4a8e60c8d8",
   "lastOpenFiles": [
+    "Homework 12.md",
     "Computer Science/Distributed Systems/Security.md",
     "Computer Science/Distributed Systems/Concurrency.md",
     "Computer Science/Distributed Systems/Distributed Mutual Exclusion.md",
@@ -213,7 +219,6 @@
     "Computer Science/Distributed Systems/Remote Procedure Calls.md",
     "Computer Science/Distributed Systems/Logging and Checkpoints.md",
     "Presentation Chandy-Lamport.md",
-    "Guest Lecture 15440.md",
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.be7a7161e170",
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.b4e85d4d1c9b",
     "sedJPPepA",
