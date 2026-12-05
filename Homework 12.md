@@ -92,4 +92,57 @@ Since $\nabla \cdot E=\rho$ then
 $$\nabla \cdot \left( \frac{\partial E}{\partial t} \right)=\frac{\partial \rho}{\partial t}$$
 and
 $$\nabla J + \frac{\partial \rho}{\partial t}=0$$
-##### 
+##### b)
+If $\rho=0$ and $J=0$ then:
+$$\begin{align}
+\nabla \cdot E = 0 \\
+\nabla \cdot B = 0 \\
+\nabla \times E = -\frac{\partial B}{\partial t}\\
+\nabla \times B = \frac{\partial E}{\partial t}
+\end{align}$$
+Using that fact:
+$$\begin{aligned} \nabla\times(\nabla\times\mathbf E) &=-\frac{\partial}{\partial t}(\nabla\times\mathbf B)\\ &=-\frac{\partial}{\partial t} \left(\frac{\partial\mathbf E}{\partial t}\right)\\ &=-\frac{\partial^2\mathbf E}{\partial t^2} \end{aligned}$$
+Also by problem 4 and the fact that $\nabla \cdot E = 0$:
+$$\nabla\times(\nabla\times\mathbf E) =\nabla(\nabla\cdot\mathbf E)-\nabla^2\mathbf E =-\nabla^2\mathbf E$$
+Equating we get:
+$$\frac{\partial^2\mathbf E}{\partial t^2}=\nabla^2\mathbf E$$
+Now we do the same for the last equation:
+$$\begin{aligned} \nabla\times(\nabla\times\mathbf B) &=\frac{\partial}{\partial t}(\nabla\times\mathbf E)\\ &=\frac{\partial}{\partial t} \left(-\frac{\partial\mathbf B}{\partial t}\right)\\ &=-\frac{\partial^2\mathbf B}{\partial t^2} \end{aligned}$$
+$$\nabla\times(\nabla\times\mathbf B)=-\nabla^2\mathbf B$$
+$$\frac{\partial^2\mathbf B}{\partial t^2}=\nabla^2\mathbf B$$
+### Problem 6
+Let $A(r)$ be the average value of $\phi$ on the circle at the boundary of $B_r$ (call it $C_r$)
+$$
+A(r)=\frac{1}{2\pi r}\int_{C_r}\phi\,ds
+$$
+Let $(x,y)=(r\cos\theta,r\sin\theta)$, where $0\le\theta\le2\pi$:
+$$
+A(r)=\frac{1}{2\pi}\int_0^{2\pi} \phi(r\cos\theta,r\sin\theta)\,d\theta
+$$
+$$
+A'(r)=\frac{1}{2\pi}\int_0^{2\pi} \left( \phi_x(r\cos\theta,r\sin\theta)\cos\theta +\phi_y(r\cos\theta,r\sin\theta)\sin\theta \right)\,d\theta
+$$
+
+The outward unit normal is $n=(\cos\theta,\sin\theta)$, so the integrand is $\nabla\phi\cdot n$
+$$
+A'(r)=\frac{1}{2\pi r} \int_{C_r}\nabla\phi\cdot n\,ds
+$$
+Since $\phi$ is harmonic, the divergence theorem gives
+$$
+\begin{aligned}
+A'(r)
+&=\frac{1}{2\pi r}\iint_{B_r}\nabla\cdot(\nabla\phi)\,dA\\
+&=\frac{1}{2\pi r}\iint_{B_r}\nabla^2\phi\,dA\\
+&=0
+\end{aligned}
+$$
+So $A(r)$ is constant, and continuity gives
+$$
+\lim_{r\to0^+}A(r)
+=\frac{1}{2\pi}\int_0^{2\pi}\phi(0,0)\,d\theta
+=\phi(0,0)
+$$
+Thus, using $|C_r|=2\pi r$,
+$$
+\phi(0,0)=\frac{1}{|C_r|} \int_{C_r}\phi\,ds
+$$
