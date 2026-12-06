@@ -5,53 +5,26 @@ author:
 description:
 aliases:
 date created: Saturday, April 11th 2026, 5:16:03 pm
-date modified: Monday, November 30th 2026, 10:36:57 pm
+date modified: Sunday, December 6th 2026, 1:31:44 am
 ---
 
-# Tomorrow (Nov. 30)
-- [x] 10-11:30pm - Unit 6.2 Calculus
-- [x] 3:30-6pm - Daybreak
-- [x] 6:30 - 11pm:
-	- [x] Read distributed code, review Chandy Lamport lecture
-	- [x] Leave Computational Perception working
-	- [x] Leave algorithms working
-# Dec 1
-- [x] Read Distributed code
+Distributed today:
+- 17, 18, 19, 20
 
-# Dec 2
-- [x] Distributed homework
-- [ ] Online algorithms (most) Approximation algorithms (most)
-- [ ] General matchings (beginning), convolution (beginning)
-- [x] Algorithms Homework
-- [ ] Sanii rebuild Metabase (needs to be done)
+Tomorrow:
+- 21 onwards
+- Homeworks
+- Practice final
+- Algo: all last homework related content
+- Algo practice final
 
-# Dec 3
-- [ ] 6.3
-- [ ] Algorithms: finish lectures
-- [ ] Distributed - Paxos, Security
-- [ ] Distributed - Fault Tolerance, RAID -> with homeworks
-- [ ] Calculus 3D print -> both model and printing!
+Monday:
+- Games, hashes
+- All the rest quick review
+- Algo practice final
 
-# Dec 4
-- [ ] Distributed - BTF until MapReduce
-- [ ] Calculus 6.4, 6.5
-- [ ] Algorithms - General Matchings
-
-# Dec 5
-- [ ] Calculus - 6.6, 6.7
-- [ ] Calculus - Center of mass, probability and exercises
-- [ ] Distributed - Spark until Kafka
-- [ ] Algorithms - Games
-
-# Dec 6
-- [ ] Calculus - First quarter of the course, 6.8
-- [ ] Algorithms
-
-# Dec 7
-- [ ] Calculus - Second quarter of the course
-- [ ] Algorithms
-
-
+Tuesday:
+- Algo practice final
 
 - [ ] GoDaddy domain
 - [ ] Take down Ec3 instance with personal server

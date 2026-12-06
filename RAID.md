@@ -60,32 +60,67 @@ Each logical read/write can be multiple physical
 - Latency: how many physical operations must be done sequentially?
 - Throughput: how many total?
 
+# Single Disk
+
+**Capacity:** B (blocks per disk)
+**Reliability:** 0
+**Write throughput:** R (R/W throughput per disk)
+**Write latency:** D (time to R/W 1 block)
+**Read throughput:** R
+**Read latency:** D
 # RAID 0
 
 Striping. Interleaves data blocks across multiple disks.
 E.g.: file 1234, each block goes to one disk.
 
-**Capacity:** N disks * B blocks
-**Reliability:** 0 (NOT fault tolerant)
-**Write throughput:** N * B
-**Write latency:** D time to R/W 1 block
-**Read throughput:** N * B
+**Capacity:** N disks * B
+**Reliability:** 0
+**Write throughput:** N * R
+**Write latency:** D
+**Read throughput:** N * R
 **Read latency:** D
 # RAID 1
 
 Mirroring independent disks
 
-**Capacity:** B blocks
+**Capacity:** B
 **Reliability:** N - 1
-**Write throughput:** R (throughput per disk)
+**Write throughput:** R
 **Write latency:** D
-**Read throughput:** N * B
+**Read throughput:** N * R (read each block from different disks)
 **Read latency:** D
 
 # RAID 4
 
-Data striping plus parity disk
+Uses a single parity disk instead of replication.
+
+Use one disk to store $P = B_{1} \oplus B_{2} \oplus B_{3}$. 
+If block $B_1$ is lost we do $B_{2} \oplus B_{3} \oplus P = B_{1}$, since $X \oplus X = 0$.
+
+**Capacity:** (N - 1) * B
+**Reliability:** 1
+**Write throughput:** $\frac{R}{2}$ (every block must be accompanied with parity disk write, in parallel)
+**Write latency:** 2D
+**Read throughput:** (N - 1) * R
+**Read latency:** D
 
 # RAID 5 
 
-Data striping plus stripped (rotating) parity
+Use parity blocks but stripe them across multiple disks.
+
+
+**Capacity:** (N - 1) * B
+**Reliability:** 1
+**Write throughput:** $\frac{N \cdot R}{4}$
+- Each write can access a different disk for parity (concurrent writes won’t block)
+- Divide by 4 because four operations: read old data, read old parity, write new data, write new parity.
+- It should also be $/4$ in RAID 4 but we were consider two disks (parity and data) there so it became $\frac{2R}{4}=\frac{R}{2}$.
+**Write latency:** 2D
+**Read throughput:** N * R (every disk can now help with reading, previously the parity one didn’t have any useful data to be read)
+**Read latency:** D
+
+# Estimating availability
+
+**Mean Time to First Data Loss (MTTDL)**
+
+- We want to store 200 disks worth of logical data
