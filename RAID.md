@@ -124,3 +124,35 @@ Use parity blocks but stripe them across multiple disks.
 **Mean Time to First Data Loss (MTTDL)**
 
 - We want to store 200 disks worth of logical data
+
+**RAID-1** mirroring only in one disk
+
+- Will need 400 physical disks for 200 logical
+- Compute 1 disk set’s
+- Overall RAID system = a set of logical disks with $MTTF = MTTDL$
+- RAID experiences data loss when any set experiences data loss
+- MTTDL RAID= MTT first disk set failure
+
+- MTTF of drive is ~1.2M hours
+- With two disks: twice more likely to fail
+- Mean time to first disk failure = MTTF / 2
+
+**RAID 0**
+
+- Data loss after first disk fails
+- MTTDL = mean time to first disk failure = MTTDL drive / n
+
+**RAID 1** (two copies)
+
+- Expected time to first disk failure = MTTF drive / 2
+- Expected time to second disk failure = MTTF drive / 1 (since tolerance is N - 1 = 2 - 1 = 1 we need a second failure for data loss)
+- MTTDL set = 1.5 * MTTF drive
+
+- MTTDL RAID 1 = MTTDL set / # sets
+
+**RAID 4**
+
+- 250 physical drives needed (1 in every 4 is parity only)
+- 50 sets
+- MTTDL = MTTF drive / 5 + MTTF drive / 4 (second failure) = 0.45 MTTF drive
+- MTTDL RAID 4 = MTTDL / 50
