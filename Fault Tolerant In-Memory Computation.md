@@ -54,6 +54,41 @@ Why immutable?
 
 **TWO classes of operations on RDDs**
 - Transformations -> return other RDDs
-	- **Lazy**, result not im
+	- **Lazy**, result not immediately computed
+	- Example: map
 - Actions -> compute a result based on an RDD and either returned or saved to storage
+	- **Eager**, result immediately computed
+	- Example: reduce
 
+
+Distinct([numtasks]) return new dataset that contains distinct elements of the source
+
+flatMap(func) -> similar to map, but each input can be mapped to 0 or more output items (fun returns a Seq rather than an item)
+
+![[Fault Tolerant In-Memory Computation-1.png]]
+
+**Actions**
+
+reduce
+take(n) -> returns array with first n elements
+collect() -> returns all the elements as an array
+takeOrdered(n, key=func) -> returns n elements ordered in ascending oredr or as specified by the optional key func
+
+##### narrow vs wide dependencies
+
+Narrow: each parent partition feeds at most one child partition
+
+Wide: a parent partition may feed multiple child partitions
+
+
+**Stage**: cut wherever data is shuffled
+
+Losing a partition: if narrow dependency so far, cheap.
+
+#### Unified Computation Abstraction
+
+Spark is not a good fit for:
+- non batch workloads
+	- applications with fine-grained updates share state
+- datasets that don’t fit into memory
+- direct training of ML (cleaning + prep is fine)
