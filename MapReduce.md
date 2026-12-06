@@ -65,10 +65,44 @@ Machine independent programming model: runtime system between hardware and appli
 ### MapReduce Cluster Model
 
 **Map** computation across many input objects $x_{n}$
-Produce intermediate key-value pairs for collation (**shuffle**)
+Distribute/sort the values (**shuffle**)
 **Reduce** values with same key via reduction function
 
 Runtime system resolves allocation and reliability.
 
 #### Hadoop
 
+File system + MapReduce
+HDFS Fault Tolerance: 3 copies of file
+Locality: place a file in:
+- Same node as HDFS, if not in same rack, if not anywhere else
+
+**API**
+- Programmers supply Mapper and Reducer classes
+- **Mapper**
+	- Steps through file one line at time
+	- Code generates sequence of key, value pairs
+	- Default types for key and values are strings
+- **Shuffling**
+	- Built in aggregation by key
+- **Reducer**
+	- Given key + iterator that generates sequence of values
+	- Generate one or more key, value pairs
+
+Example: counting friends in common given adjacency list
+
+- Map (a, other nodes) gives (a, node) -> (friends of a)
+- Shuffling matches (a, b) with (b, a) and we’ll end up with both of their friends list
+- Reduce computes intersection between them
+
+**MapReduce**
+- Computation broken into many, short-lived tasks
+- Use disk storage to hold intermediate results
+- Failure -> reschedule task
+
+- Great flexibility in placement, scheduling, load balancing
+- Can access large datasets
+
+- Higher overhead and lower performance
+
+![[MapReduce.png]]
