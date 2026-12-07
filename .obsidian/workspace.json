@@ -98,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -265,18 +265,18 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "c04e29e38d69cf29",
+  "active": "2dc8d375f2fb1da0",
   "lastOpenFiles": [
+    "RAID.md",
+    "Internet Content Delivery.md",
+    "Byzantine Fault Tolerance.md",
     "Fault Tolerant In-Memory Computation.md",
+    "MapReduce.md",
     "Virtualization.md",
     "_assets/Fault Tolerant In-Memory Computation-1.png",
     "_assets/Fault Tolerant In-Memory Computation.png",
-    "MapReduce.md",
     "_assets/MapReduce.png",
-    "Internet Content Delivery.md",
-    "Byzantine Fault Tolerance.md",
     "Untitled 13.md",
-    "RAID.md",
     "Fault Tolerance.md",
     "Home.md",
     "Homework 12.md",
