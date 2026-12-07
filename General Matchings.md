@@ -35,6 +35,24 @@ An **augmenting path** in $G$ and $R$ is a path which alternates between unmatch
 
 - Do a BFS in $G$, partitioning the vertices into layers
 	- Layer 0 are all unmatched vertices in $M$
-	- Layer $i$ are contains vertices we discover for the first time from vertices in $i-1$
+	- Layer $i$ are the vertices we discover for the first time from vertices in $i-1$
 		- For each vertex we keep track of the “parent” who allowed us to discover
-	- 
+		- Even and odd cases for $i$ below
+1. odd $i$
+
+Consists of vertices that have not occurred in a previous layer and which are reachable from layer $i-1$ via an **unmatched edge**. If we find $(u,v)$ where $u$ and $v$ are **both** in layer $i-1$ we found a blossom or an augmenting path.
+
+2. even $i$
+
+Identical to the odd case but via a **matched edge**.
+
+The above process will terminate when a layer has zero vertices or when it finds $(u,v)$. In the case of an empty layer there are no augmenting paths.
+
+If it finds $(u,v)$, then we trace back with parent pointers to find an alternating path from $u$ to layer 0 and it does the same for $v$.
+
+If the two paths are disjoint, then they can be combined to make an augmenting path. Otherwise they make a blossom.
+
+#### Proof
+
+We prove if $(G, M)$ has an augmenting path then the algorithm will return a blossom or an augmenting path.
+
