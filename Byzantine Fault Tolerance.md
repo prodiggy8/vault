@@ -37,4 +37,44 @@ Network of $n$ nodes $S_{1},\dots,S_{n}$ where $S_1$ is the leader. Maximum $f$ 
 
 ### Dolev-Strong protocol
 
-- $N$
+A $k$-signature is a value and a sequence of signatures:
+$$(v,\sigma_{S_{1}}(v), \sigma_{S_{2}}(\sigma_{S_{1}(v)}),\dots)$$
+- First signer should be the leader
+
+Operate in $f+1$ rounds for a max of $f$ dishonest nodes.
+At round $t$, $t$ distinct signatures are required to send a message
+
+$\text{set}_{i}$ is the set of values accepted by node $i$.
+**Round 1**
+- Initialize $\text{set}_{i}=\{  \}$
+- Leader broadcasts $(v, [S_{1}])$, outputs $v$
+**Round $2,\dots,f+1$**
+- For each $(v, [\text{sigs}])$ received in round $t-1$
+	- if $v \notin \text{set}_{i}$ and $[\text{sigs}]$ is a $(t-1)$-signature chain not already signed by $S_{i}$
+		- Add $v$ to $\text{set}_{i}$
+		- Append $S_{i}$’s signature to chain
+		- Broadcast message
+
+At the end of protocol:
+- Do the same as in previous rounds, but don’t broadcast
+
+If $|\text{set}_{i}|=1$ then $S_{i}$ outputs $v$, otherwise output default $\bot$
+
+**Any $f<n$ works for Dolev-Strong, as long as $f+1$ rounds**
+
+Requires: synchronous communication, PKI, $O(n^2f^2)$, optimized $O(n^2f)$
+
+___
+With no PKI, for $f\geq \frac{n}{3}$, there is no Byzantine broadcast protocol that satisfies termination, agreement, and validity.
+
+Why? Indistinguishability
+
+___
+For asynchronous networks, for every $n\geq 2$ with $f=1$, no deterministic protocol for the Byzantine agreement satisfies termination, agreement, and validity.
+___
+For partially synchronous, if and only if $f<\frac{n}{3}$.
+___
+# PBFT
+
+# Paxos under Byzantine Faults
+
