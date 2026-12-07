@@ -98,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -265,12 +265,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "2dc8d375f2fb1da0",
+  "active": "0e75471230722fad",
   "lastOpenFiles": [
+    "Fault Tolerant In-Memory Computation.md",
     "RAID.md",
     "Internet Content Delivery.md",
     "Byzantine Fault Tolerance.md",
-    "Fault Tolerant In-Memory Computation.md",
     "MapReduce.md",
     "Virtualization.md",
     "_assets/Fault Tolerant In-Memory Computation-1.png",

@@ -37,20 +37,4 @@ Network of $n$ nodes $S_{1},\dots,S_{n}$ where $S_1$ is the leader. Maximum $f$ 
 
 ### Dolev-Strong protocol
 
-Setup:
-- at the beginning of each round nodes send messages
-- At the end, nodes receive messages sent at the beginning
-
-**Signature chain**
-- $k$-signature chain denoted by $(v,[sigs])$
-	- $k$ distinct signatures
-	- All valid
-	- First signed is leader
-
-$$(v, \sigma_{S_{1}}(v),\sigma_{S_{2}}(\sigma_{S_{1}}(v)),\dots)$$
-
-Protocol operates in $f+1$ rounds
-Each round nodes broadcast messages
-Restrict what are “valid” messages to broadcast
-Round $t$ can only broadcast messages with $t$ distinct signatures
-
+- $N$
