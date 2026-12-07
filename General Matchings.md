@@ -7,6 +7,7 @@ aliases:
 date created: Thursday, December 3rd 2026, 1:30:42 am
 date modified: Thursday, December 3rd 2026, 1:30:44 am
 ---
+# Augmenting Paths
 Matching is a set of edges such that none of them have endpoints in common.
 
 Let $R$ be the current matching. Suppose there’s another matching $B$ bigger than $R$. Take $P$, the set of edges in $R$ or $B$, but not both. Color the edges in $B$ blue and the edges in $R$ red and look at the connected components of $P$.
@@ -29,3 +30,11 @@ An **augmenting path** in $G$ and $R$ is a path which alternates between unmatch
 
 # Blossoms
 
+> [!Theorem]
+> $\text{Blossom-BFS}(G, M)$ either finds an augmenting path, finds a blossom, or proves that there is no augmenting path (and $M$ is a maximum matching)
+
+- Do a BFS in $G$, partitioning the vertices into layers
+	- Layer 0 are all unmatched vertices in $M$
+	- Layer $i$ are contains vertices we discover for the first time from vertices in $i-1$
+		- For each vertex we keep track of the “parent” who allowed us to discover
+	- 
