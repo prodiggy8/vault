@@ -56,3 +56,4 @@ If the two paths are disjoint, then they can be combined to make an augmenting p
 
 We prove if $(G, M)$ has an augmenting path then the algorithm will return a blossom or an augmenting path.
 
+- If $(u,v)$ is a matched e
