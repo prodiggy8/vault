@@ -53,6 +53,11 @@ m \leq \frac{\log n+M}{\log\left( \frac{4}{3} \right)}=2.41(\log n+M)
 **Lower bound:** no deterministic algorithm can make $<2M$ mistakes.
 ##### Randomized Weighted Majority
 
-Start with unit weights as above. We predict $1$ with probability
-$$\frac{\sum_{j \text{ says } 1}w_{j}}{\sum_{j}w_{j}}$$
-and $0$ otherwise. When expert makes mistake, we multiply its weight by $(1-\epsilon)$
+Start with unit weights. At each time pick a random expert, where expert $i$ is picked with probability $\frac{w_{i}}{\sum_{j}w_{j}}$ and use his prediction. Decrease weight by $(1-\epsilon)$ if mistake.
+
+> [!Theorem]
+> Let $\epsilon \leq \frac{1}{2}$. If best expert makes $M$ mistakes, the expected number of mistakes for this algorithm is at most $(1+\epsilon)M + \frac{\ln n}{\epsilon}$
+
+*Proof.*
+
+Same potential $\Phi=\sum_{j} w_{j}$. 

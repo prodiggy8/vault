@@ -36,9 +36,39 @@
               "icon": "lucide-file",
               "title": "Multiplicative Weights"
             }
+          },
+          {
+            "id": "7a669c9291657897",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fast Fourier Transform.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Fast Fourier Transform"
+            }
+          },
+          {
+            "id": "0e6483c55541bd70",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Final 1 practice.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Final 1 practice"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -205,10 +235,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "7b62fc8f24773210",
+  "active": "7a669c9291657897",
   "lastOpenFiles": [
-    "Home.md",
+    "Final 1 practice.md",
+    "Fast Fourier Transform.md",
     "Multiplicative Weights.md",
+    "Home.md",
     "Untitled 18.md",
     "General Matchings.md",
     "Untitled 17.md",
@@ -234,8 +266,6 @@
     "Computer Science/Distributed Systems/Distributed Mutual Exclusion.md",
     "Computer Science/Distributed Systems/Filesystems.md",
     "Computer Science/Distributed Systems/Distributed Transactions, Two-Phase Commit.md",
-    "Computer Science/Distributed Systems/Midterm Review.md",
-    "Computer Science/Distributed Systems/Go.md",
     "_assets/WhatsApp Image 2026-12-04 at 09.27.46.jpeg",
     "_assets/WhatsApp Image 2026-12-04 at 09.27.46 (1).jpeg",
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.be7a7161e170",
