@@ -7,25 +7,6 @@ aliases:
 date created: Saturday, April 11th 2026, 5:16:03 pm
 date modified: Sunday, December 6th 2026, 1:31:44 am
 ---
-
-Distributed today:
-- 17, 18, 19, 20
-
-Tomorrow:
-- 21 onwards
-- Homeworks
-- Practice final
-- Algo: all last homework related content
-- Algo practice final
-
-Monday:
-- Games, hashes
-- All the rest quick review
-- Algo practice final
-
-Tuesday:
-- Algo practice final
-
 - [ ] GoDaddy domain
 - [ ] Take down Ec3 instance with personal server
 - [ ] Need change card in Azure SSO registration
