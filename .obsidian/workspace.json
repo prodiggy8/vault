@@ -53,22 +53,22 @@
             }
           },
           {
-            "id": "0e6483c55541bd70",
+            "id": "9119cfac7ca6ae1e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Final 1 practice.md",
+                "file": "Convolutions.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Final 1 practice"
+              "title": "Convolutions"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -235,11 +235,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "7a669c9291657897",
+  "active": "9119cfac7ca6ae1e",
   "lastOpenFiles": [
-    "Home.md",
+    "Untitled 19.md",
     "Final 1 practice.md",
     "Fast Fourier Transform.md",
+    "Home.md",
     "Multiplicative Weights.md",
     "Untitled 18.md",
     "General Matchings.md",
@@ -265,7 +266,6 @@
     "Computer Science/Distributed Systems/Concurrency.md",
     "Computer Science/Distributed Systems/Distributed Mutual Exclusion.md",
     "Computer Science/Distributed Systems/Filesystems.md",
-    "Computer Science/Distributed Systems/Distributed Transactions, Two-Phase Commit.md",
     "_assets/WhatsApp Image 2026-12-04 at 09.27.46.jpeg",
     "_assets/WhatsApp Image 2026-12-04 at 09.27.46 (1).jpeg",
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.be7a7161e170",

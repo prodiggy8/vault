@@ -63,6 +63,33 @@ $$
 F_{N}(A)_{j} &= A(\omega^j)  \\
 &=\sum_{i}a_{i}(\omega^j)^i \\
 &=\sum_{i \text{ even}}a_{i}(\omega^j)^i + \sum_{i \text{ odd}}a_{i}(\omega^j)^i \\
-&=
+&=\sum_{i=0}^{N/2 - 1}a_{2i}(\omega^j)^{2i} + \sum_{i=0}^{N/2 - 1}a_{2i+1}(\omega^j)^{2i+1} \\
+&=\sum_{i=0}^{N/2 - 1}a_{2i}(\omega^2)^{ij}  + \omega^j \sum_{i=0}^{N/2 - 1}a_{2i+1}(\omega^2)^{ij} \\
+&=\sum_{i=0}^{N/2 - 1}a_{2i}(\omega_{N / 2})^{i(j \mod N / 2)}  + \omega_{N}^j \sum_{i=0}^{N/2 - 1}a_{2i+1}(\omega_{N/2})^{i(j \mod N/2)}
 \end{align}
 $$
+$$=F_{N/2}(A_{\text{even}})_{j \mod N / 2} + \omega^j_{N} F_{N / 2}(A_{\text{odd}})_{j \mod N / 2}$$
+```pseudo title=FFT
+FFT([a0, a1, ...], omega, N):
+	if N = 1 then return a0
+	
+	F_even = FFT([a0, a2, ...], omega^2, N/2)
+	F_odd = FFT([a1, a3, ...], omega^2, N/2)
+	F = []
+	x = 1
+	
+	for j = 0 to N - 1:
+		F[j] = F_even[j mod N/2] + x * F_odd[j mod N/2]
+		x = x * omega
+		
+	return F
+```
+
+Recurrence: $2T\left( \frac{N}{2} \right) + O(N) = O(N \log N)$
+
+#### Inverse DFT
+
+The previous solves step 2 of the algorithm We still need to interpolate to get back the coefficients.
+
+The forward transofrm takes the coefficients and computes its **values** at the roots of unity. **Interpolation** will take the values and recover the coefficients.
+$$F^{-1}_{N}(F_{N}(A) \cdot F_{N}(B))$$
