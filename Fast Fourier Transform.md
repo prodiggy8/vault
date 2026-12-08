@@ -15,3 +15,9 @@ $$c_{k}=\sum_{0\leq i \\ j \leq k \\ i + j = k}a_{i}b_{j} =\sum_{0 \leq i \leq k
 $$\omega^n=1$$
 There are exactly $n$ complex $n^{\text{th}}$ roots of unity:
 $$e^\frac{{2\pi ik}}{n}=(e^{\frac{2\pi i}{n}})^k$$ for $k=0,1,\dots,n-1$.
+
+So we can define them as powers of the first root! $\omega$ is a **primitive** $n^{\text{th}}$ root of unit if:
+$$\begin{align}
+\omega^n=1 \\
+\omega^j \neq 1 && 0 < j < n
+\end{align}$$
