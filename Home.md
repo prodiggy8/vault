@@ -13,10 +13,13 @@ date modified: Sunday, December 6th 2026, 1:31:44 am
 - [ ] Write setup for Vim + Tmux + Kitty session 
 - [ ] Write scripts to change Git and GCP credentials
 
-- Ask Jared to change time of meeting
 - Buy ticket — call first
 - Call about SSN
 - Email pet services immediatelly
+
+- [ ] Need to add one system prompt
+- [ ] Document Claude API rate limiting
+
 
 # Other
 

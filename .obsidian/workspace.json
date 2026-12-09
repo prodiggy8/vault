@@ -4,71 +4,71 @@
     "type": "split",
     "children": [
       {
-        "id": "26da8f95b7a7e231",
+        "id": "44c2c6c3c712f812",
         "type": "tabs",
         "children": [
           {
-            "id": "8b7496f416c7d702",
+            "id": "559ea32af1dd7996",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "General Matchings.md",
+                "file": "CS Learn - Autolab.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "General Matchings"
+              "title": "CS Learn - Autolab"
             }
           },
           {
-            "id": "7b62fc8f24773210",
+            "id": "41f84609284d0ab7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Multiplicative Weights.md",
+                "file": "CS Learn - Symbolic Expressions.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Multiplicative Weights"
+              "title": "CS Learn - Symbolic Expressions"
             }
           },
           {
-            "id": "7a669c9291657897",
+            "id": "68e9b0de4b048b0d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fast Fourier Transform.md",
+                "file": "CS Learn - Sentry.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Fast Fourier Transform"
+              "title": "CS Learn - Sentry"
             }
           },
           {
-            "id": "9119cfac7ca6ae1e",
+            "id": "deffe2c40da84f4e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "General Matchings.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "General Matchings"
+              "title": "Home"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -235,14 +235,21 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "7a669c9291657897",
+  "active": "deffe2c40da84f4e",
   "lastOpenFiles": [
-    "Multiplicative Weights.md",
+    "Untitled 22.md",
+    "CS Learn - Symbolic Expressions.md",
+    "CS Learn - Sentry.md",
+    "CS Learn - Autolab.md",
+    "Untitled 21.md",
+    "CS Learn - Sentry.md.tmp.5924.88c40bf0ac60",
+    "Untitled 20.md",
     "General Matchings.md",
+    "Multiplicative Weights.md",
+    "Home.md",
     "Flows - Lecture 2.md",
     "Math/Calculus in Three Dimensions/Lecture 2.md",
     "Flows - Lecture 1.md",
-    "Home.md",
     "Untitled 19.md",
     "Final 1 practice.md",
     "Fast Fourier Transform.md",
@@ -257,15 +264,9 @@
     "Byzantine Fault Tolerance.md",
     "Blockchains.md",
     "Internet Content Delivery.md",
-    "MapReduce.md",
-    "Untitled 14.md",
     "_assets/Fault Tolerant In-Memory Computation-1.png",
     "_assets/Fault Tolerant In-Memory Computation.png",
     "_assets/MapReduce.png",
-    "Untitled 13.md",
-    "Fault Tolerance.md",
-    "Homework 12.md",
-    "Computer Science/Distributed Systems/Security.md",
     "_assets/WhatsApp Image 2026-12-04 at 09.27.46.jpeg",
     "_assets/WhatsApp Image 2026-12-04 at 09.27.46 (1).jpeg",
     "Daybreak Sourcing Engine Phase 1.md.tmp.5771.be7a7161e170",
@@ -282,7 +283,6 @@
     "Computer Science/Algorithms/451/Homeworks",
     "Computer Science/Distributed Systems",
     "Computer Science/Algorithms/451",
-    "Math/Calculus in Three Dimensions",
     "Untitled.canvas"
   ]
 }
