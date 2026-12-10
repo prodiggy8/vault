@@ -15,7 +15,6 @@ date modified: Wednesday, December 9th 2026, 8:51:26 pm
 - [ ] Write scripts to change Git and GCP credentials
 
 - Call about SSN
-- Email pet services immediatelly
 
 - [ ] Need to add one system prompt
 - [ ] Document Claude API rate limiting
