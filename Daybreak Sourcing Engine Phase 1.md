@@ -52,14 +52,24 @@ Grabbed papers from OpenAlex from before 2022, ran the pipeline, ranked based on
 
 ## Next
 - [ ] We must extract more schools I will probably need an LLM API key to do that.
-	- Top 20 CS
-	- Top 20 USA
+	- [x] Top 20 CS
+	- [x] Top 20 USA
 	- CS Rankings AI pages
-- [ ] **Monthly** job to re-download pages, re-extract people to get:
+- [x] **Monthly** job to re-download pages, re-extract people to get:
 	- Who left
 	- New people
 
-- [ ] X following graph is the next lowest hanging fruit. I found a SaaS that we can copy. I will start a free trial and try to reverse engineer.
+- [x] X following graph is the next lowest hanging fruit. I found a SaaS that we can copy. I will start a free trial and try to reverse engineer.
+
+- [ ] Create an interface
+	- [ ] CRUD
+	- [ ] Schedule runs
+	- [ ] See costs
+	- [ ] Host Vercel
 
 - [ ] Linkedin: I will need an Apify key, will send details later.
 	- Ask Harmonic for API pricing
+
+- [ ] Twitter polish
+
+- [ ] MCP or repo for company brain
