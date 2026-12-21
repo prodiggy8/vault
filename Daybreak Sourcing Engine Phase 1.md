@@ -62,10 +62,7 @@ Grabbed papers from OpenAlex from before 2022, ran the pipeline, ranked based on
 - [x] X following graph is the next lowest hanging fruit. I found a SaaS that we can copy. I will start a free trial and try to reverse engineer.
 
 - [ ] Create an interface
-	- [ ] CRUD
-	- [ ] Schedule runs
-	- [ ] See costs
-	- [ ] Host Vercel
+
 
 - [ ] Linkedin: I will need an Apify key, will send details later.
 	- Ask Harmonic for API pricing
